@@ -3,7 +3,10 @@
     "allow": [
       "Bash(awk -F= '{print $1\": \"length\\($2\\)\" chars\"}' .env)",
       "Bash(.venv/bin/python -m pip list)",
-      "Bash(.venv/bin/python claude_agent.py)"
+      "Bash(.venv/bin/python claude_agent.py)",
+      "Bash(pkill -f \"agent.py\")",
+      "Bash(curl -s -m3 http://127.0.0.1:8000)",
+      "Bash(echo \"curl exit: $?\")"
     ]
   }
 }
