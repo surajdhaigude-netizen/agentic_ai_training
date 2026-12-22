@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(awk -F= '{print $1\": \"length\\($2\\)\" chars\"}' .env)",
+      "Bash(.venv/bin/python -m pip list)",
+      "Bash(.venv/bin/python claude_agent.py)"
+    ]
+  }
+}

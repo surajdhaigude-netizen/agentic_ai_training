@@ -1,0 +1,11 @@
+# Virtual environments (anywhere in the repo)
+.venv/
+venv/
+
+# Environment variables / API keys
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
