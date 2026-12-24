@@ -6,7 +6,15 @@
       "Bash(.venv/bin/python claude_agent.py)",
       "Bash(pkill -f \"agent.py\")",
       "Bash(curl -s -m3 http://127.0.0.1:8000)",
-      "Bash(echo \"curl exit: $?\")"
+      "Bash(echo \"curl exit: $?\")",
+      "Read(//home/surajks1038/**)",
+      "Bash(Day_01/.venv/bin/python -c \"import mcp\")",
+      "Bash(Day_01/.venv/bin/python -c \"import psycopg\")",
+      "Bash(Day_01/.venv/bin/python -c \"import psycopg2\")",
+      "Bash(Day_01/.venv/bin/pip install *)",
+      "Bash(Day_01/.venv/bin/pip list *)",
+      "Bash(Day_01/.venv/bin/python -c \"from mcp.server import MCPServer\")",
+      "Bash(timeout 110 ../Day_01/.venv/bin/python mcp_client_bridge.py --prompt-arg ticket_id=TKT-501 \"Check SLA and open tickets.\")"
     ]
   }
 }
