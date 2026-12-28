@@ -1,0 +1,46 @@
+{
+  "semantic": {
+    "policy_refund_sla_doc": {
+      "key": "policy_refund_sla_doc",
+      "value": "Enterprise accounts get priority SLA review",
+      "trust": "authoritative_doc",
+      "source": "docs://refund-policy.md",
+      "updated_at": 1798102044.5997057,
+      "ttl_seconds": null
+    },
+    "tickets_snapshot": {
+      "key": "tickets_snapshot",
+      "value": "{\n  \"backend\": \"sqlite-readonly-fallback\",\n  \"columns\": [\n    \"ticket_id\",\n    \"status\",\n    \"priority\",\n    \"subject\",\n    \"customer_id\",\n    \"customer_name\",\n    \"tier\"\n  ],\n  \"rows\": [\n    [\n      \"TKT-501\",\n      \"open\",\n      \"high\",\n ",
+      "trust": "verified_sql",
+      "source": "mcp://sql/tickets_customers",
+      "updated_at": 1798102190.681089,
+      "ttl_seconds": null
+    }
+  },
+  "episodic": [
+    {
+      "key": "ep_1",
+      "value": "PARTIAL_EVIDENCE for 'What is our SLA and refund policy?' (queries=3, docs=1, gaps=4)",
+      "trust": "episodic_summary",
+      "source": "agentic_rag.py",
+      "updated_at": 1798102044.5579417,
+      "ttl_seconds": null
+    },
+    {
+      "key": "ep_2",
+      "value": "INSUFFICIENT_EVIDENCE for 'Which tickets need escalation?' (queries=3, docs=1, gaps=3)",
+      "trust": "episodic_summary",
+      "source": "agentic_rag.py",
+      "updated_at": 1798102044.599965,
+      "ttl_seconds": null
+    },
+    {
+      "key": "ep_3",
+      "value": "[mcp_stdio] PARTIAL_EVIDENCE for 'What is our SLA policy and which open tickets are enterprise?' (queries=3, chunks=5, gaps=1)",
+      "trust": "episodic_summary",
+      "source": "agentic_rag.py",
+      "updated_at": 1798102190.6816816,
+      "ttl_seconds": null
+    }
+  ]
+}
